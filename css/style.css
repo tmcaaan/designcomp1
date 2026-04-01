@@ -4,14 +4,18 @@
 header {
   position: relative;
   width: 100%;
+
+  background-image: url(../img/main.jpg);
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+
+  margin-bottom: 80px;
+  height: 100vh;
+
 }
 
-header img:first-child {
-  width: 100%;
-  display: block;
-}
-
-header img:last-child {
+.logo {
   position: absolute;
   top: 20px;
   right: 20px;
@@ -23,8 +27,7 @@ header img:last-child {
     height: 600px;
   }
 
-  header img:first-child {
-    height: 100%;
+  header .logo {
     object-fit: cover;
   }
 }
@@ -53,15 +56,10 @@ section + section {
 
 #magazine {
   text-align: center;
-  padding-top: 40px;
 }
 
 #magazine h2 {
   padding-bottom: 5px;
-}
-
-#magazine p {
-  padding-bottom: 15px;
 }
 
 .magazine-text {
@@ -72,16 +70,10 @@ section + section {
   display: flex;
   justify-content: center;
   gap: 30px;
-  padding: 0 10px;
 }
 
 .magazine-img img {
   width: 520px;
-}
-
-.magazine-img {
-  display: flex;
-  gap: 30px;
 }
 
 .magazine-archive,
@@ -120,7 +112,7 @@ section + section {
  /* メイン　マガジン　スマホ*/
 @media (max-width: 768px) {
   #magazine .container {
-    padding: 0 10px;
+    padding: 0 5%;
     max-width: 100%;
   }
 
@@ -178,7 +170,6 @@ section + section {
 .fashion-img {
   position: relative;
   width: 100%;
-  display: block;
 }
 
  /* ファッション スマホ*/
@@ -236,12 +227,12 @@ section + section {
 
 .antique-text h2 {
   text-align: center;
-  margin: 10px 0;
+  margin: 0 0 10px;
 }
 
 .antique-text p {
   text-align: left;
-  margin: 15px 0;
+  margin: 0 0 15px;
   line-height: 1.6;
 }
 
@@ -250,7 +241,7 @@ section + section {
   .catalog-item {
     flex-direction: column; 
     align-items: center;
-    gap: 30px; 
+    gap: 40px; 
   }
 
   .catalog-img img,
@@ -260,14 +251,12 @@ section + section {
     height: auto;
   }
 
-  /* アンティーク */
   .antique-item {
     flex-direction: column;
     align-items: center;
     gap: 30px;
   }
 
-  /* read-more は中央揃えのまま */
   .antique-text {
     text-align: center;
   }
@@ -286,9 +275,9 @@ section + section {
   gap: 40px;
 }
 
-.black-logo + .black-ul + .black-item {
-  width: 33.333%;
-}
+/* ３カラムにする */
+#black .container > div { width: 33.33%; }
+
 
 #black h2 {
   font-size: 16px;
