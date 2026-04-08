@@ -34,7 +34,7 @@ header {
 
 /* メイン */
 .container {
-  max-width: 1200px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: 0 20px;
 }
@@ -185,25 +185,30 @@ section + section {
 .catalog-item {
   display: flex;
   align-items: center;
-  gap: 60px;
-  margin-bottom: 80px;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.catalog-img {
+  width: 50%;
 }
 
 .catalog-img img {
-  width: 500px;
+  width: 100%;
   display: block;
 }
 
 .catalog-text {
-  flex: 1;
+  width: 50%;
 }
 
 .catalog-text h2 {
   text-align: center;
-  margin: 10px 0;
+  margin: 20px 0;
 }
 
 .catalog-text p {
+  text-align: left;
   margin: 15px 0;
   line-height: 1.6;
 }
@@ -211,18 +216,17 @@ section + section {
 .antique-item {
   display: flex;
   align-items: center;
-  margin-bottom: 80px;
-  gap: 60px;
+  margin-bottom: 60px;
+  gap: 40px;
 }
 
 .antique-text {
-  flex: 1;
-  text-align: center;
+  width: 50%;
 }
 
 .antique-text h2 {
   text-align: center;
-  margin: 0 0 10px;
+  margin: 0 0 20px;
 }
 
 .antique-text p {
@@ -231,8 +235,18 @@ section + section {
   line-height: 1.6;
 }
 
+.antique-item .read-more {
+  display: block;
+  width: 120px; /* 好きな幅 */
+  margin: 20px auto 0;
+}
+
+.antique-img {
+  width: 50%;
+}
+
 .antique-img img {
-  width: 500px;
+  width: 100%;
   display: block;
 }
 
@@ -259,6 +273,7 @@ section + section {
 
   .antique-text {
     text-align: center;
+    padding-bottom: 15px;
   }
 }
 
@@ -281,10 +296,16 @@ section + section {
 
 #black h2 {
   font-size: 16px;
+  padding-bottom: 10px;
 }
 
-#black p, li {
+#black p, 
+#black li {
   font-size: 12px;
+}
+
+#black p {
+  line-height: 2;
 }
 
  /* メイン　黒の部分 スマホ*/
@@ -309,14 +330,10 @@ section + section {
     padding: 0 10px;
     line-height: 1.8;
   }
-
-/* フッター */
-.footer {
-  padding: 30px 0;
-  width: 100%;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
 }
 
+/* フッター */
+  #footer {
+    padding: 30px 0;
+    text-align: center;
+  }
